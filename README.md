@@ -62,4 +62,4 @@ Markdown here, with a blank line after the summary.
 
 ## Previewing before you publish
 
-Copy the post (and its diagrams folder) into the portfolio's `src/content/blog/` (and `public/diagrams/`) locally, run `npm run dev` there, and open `http://localhost:4321/blog/<slug>`. Don't commit the copy in the portfolio; publish by pushing here.
+In the portfolio folder, run `./sync-blogs.ps1`. It copies this repo's posts and diagrams into the site. Then run `npm run dev` and open `http://localhost:4321/blog/<slug>`. Publish by pushing here, not by committing the copies in the portfolio.
