@@ -1,19 +1,24 @@
 name: Trigger Portfolio Sync
 
+# Tells Mogeshaue/portfolio-blog to copy the posts and diagrams from this repo.
+# Needs the PAT_TOKEN secret: a GitHub token that can access portfolio-blog
+# (fine-grained: Contents read and write on portfolio-blog; classic: repo scope).
+
 on:
   push:
     branches:
       - main
-      - master
     paths:
-      - 'src/content/blog/**'
+      - "src/content/blog/**"
+      - "public/diagrams/**"
+  workflow_dispatch:
 
 jobs:
   notify-portfolio:
     runs-on: ubuntu-latest
     steps:
-      - name: Trigger Portfolio Blog Sync
-        uses: peter-evans/repository-dispatch@v2
+      - name: Trigger portfolio blog sync
+        uses: peter-evans/repository-dispatch@v3
         with:
           token: ${{ secrets.PAT_TOKEN }}
           repository: Mogeshaue/portfolio-blog
