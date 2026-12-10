@@ -1,6 +1,6 @@
 # Blogs-dev
 
-My blog posts. Everything published here appears on my portfolio site ([Mogeshaue/portfolio-blog](https://github.com/Mogeshaue/portfolio-blog)) automatically. Write and edit posts here, not in the portfolio repo: the portfolio's copies are overwritten on every sync.
+My blog posts. Everything published here appears on my portfolio site ([Mogeshaue/mogesh-portfolio](https://github.com/Mogeshaue/mogesh-portfolio), live at https://mogesh-portfolio-livid.vercel.app) automatically. Write and edit posts here, not in the portfolio repo: the portfolio's copies are overwritten on every sync.
 
 ## How publishing works
 
